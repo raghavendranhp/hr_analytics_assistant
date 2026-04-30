@@ -1,0 +1,23 @@
+#data manipulation and analysis
+pandas
+numpy
+
+#data visualization
+matplotlib
+seaborn
+
+#machine learning and anomaly detection
+scikit-learn
+scipy
+
+#web interface
+streamlit
+streamlit-option-menu
+
+#environment variables management
+python-dotenv
+
+#api requests for ollama and grok
+requests
+grok
+ollama
